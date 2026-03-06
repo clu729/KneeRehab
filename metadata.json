@@ -1,0 +1,5 @@
+{
+  "name": "KneeRehab v2.0",
+  "description": "A dynamic rehabilitation check-in application with pain-adjusted exercise plans and progress tracking.",
+  "requestFramePermissions": []
+}
